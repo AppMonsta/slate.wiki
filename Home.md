@@ -4,6 +4,7 @@
 $ cd slate
 
 # either run this to run locally
+# NOTE(luka): executing middleman server doesn't work for me locally.
 $ bundle install --path vendor/bundle
 $ bundle exec middleman server
 
