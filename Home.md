@@ -4,7 +4,7 @@
 $ cd slate
 
 # either run this to run locally
-$ bundle install
+$ bundle install --path vendor/bundle
 $ bundle exec middleman server
 
 # OR run this to run with Vagrant
